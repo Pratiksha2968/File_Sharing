@@ -1,0 +1,16 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.1
+# NOTE: spaCy is optional here because it can conflict with FastAPI's dependency chain
+# in some environments. The backend code already falls back to a regex NLP implementation
+# if spaCy isn't installed.
+# To enable spaCy, install in a compatible environment:
+#   pip install spacy==3.7.4
+#   python -m spacy download en_core_web_sm
+numpy==1.26.4
+python-dotenv==1.0.1
+# Optional: tensorflow>=2.16.0
+# pymongo==4.7.1          # real MongoDB
+# neo4j==5.20.0           # real Neo4j
+# boto3==1.34.100         # real AWS S3
